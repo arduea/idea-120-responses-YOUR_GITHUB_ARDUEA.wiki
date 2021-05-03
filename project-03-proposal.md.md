@@ -1,0 +1,5 @@
+**My Non-linear Narrative**
+
+For my non-linear narrative I will write the adventures of a girl who takes the CTA. She will begin her journey by choosing the direction of the train she will take- blue line train going towards O'hare or going towards Forest Park. She will have to choose to sit or stand. Depending on what she chooses, she will interact with different people or objects. Also, depending on which direction her train goes will determine her destination. 
+
+Her interaction will include talking to either a homeless man, a student who is lost, a lost ID on the floor, a dog, an elderly woman, a baby, the sun, a couple of middle-aged man, and maybe another girl her age. Her interactions can also manipulate what stop she will get off and can determine if she will move more her seat. This story will be inspired by the daily interactions I have had with people and things on the train. The story can potentially make the main character feel uncomfortable, scared, happy, bored, hot or cold, anxious, excited, and/or annoyed.    
