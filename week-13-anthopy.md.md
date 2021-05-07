@@ -9,5 +9,4 @@ Regardless, playing these types of games are fun. There doesn't have to be a goa
 
 Life simulation games for the most part can be played by all ages. It doesn't have violence associated to it either. Parents might feel more comfortable allowing their kids play games like this, verses games like Grand Theft Auto or Call of Duty. Like I said, there are communities where people share their experiences with life simulation games. This can help those who might suffer with depression or anxiety. They have a sense of being a part of something and can maybe find someone who feels the same way.    
 
-
-
+[My Twine](https://twinery.org/2/#!/stories/ba15887b-ceba-437c-a8da-db343353f14b/play)
